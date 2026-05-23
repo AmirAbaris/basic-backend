@@ -1,0 +1,8 @@
+import express from "express";
+
+const app = express();
+const port = 4000; // hardcoded for now
+
+app.listen(port, () => {
+  console.log(`listening on port ${port}`);
+});
